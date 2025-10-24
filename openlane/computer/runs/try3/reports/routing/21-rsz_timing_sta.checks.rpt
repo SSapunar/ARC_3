@@ -1,0 +1,61 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= Typical Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= Typical Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= Typical Corner ===================================
+
+
+max slew violations count Typical: 0
+max fanout violations count Typical: 0
+max cap violations count Typical: 0
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 9 unannotated drivers.
+ clk
+ computer_1/HI
+ computer_2/HI
+ computer_3/HI
+ computer_4/HI
+ computer_5/HI
+ computer_6/HI
+ computer_7/HI
+ computer_8/HI
+Found 1 partially unannotated drivers.
+ computer_8/LO
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 8 unconstrained endpoints.
+  alu_out_bus[0]
+  alu_out_bus[1]
+  alu_out_bus[2]
+  alu_out_bus[3]
+  alu_out_bus[4]
+  alu_out_bus[5]
+  alu_out_bus[6]
+  alu_out_bus[7]

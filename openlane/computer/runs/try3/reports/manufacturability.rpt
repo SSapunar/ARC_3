@@ -1,0 +1,19 @@
+Design Name: computer
+Run Directory: /project/openlane/computer/runs/try3
+----------------------------------------
+
+Magic DRC Summary:
+Source: /project/openlane/computer/runs/try3/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /project/openlane/computer/runs/try3/logs/signoff/41-computer.lef.lvs.log
+Number of nets: 18                         |Number of nets: 18                         
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /project/openlane/computer/runs/try3/logs/signoff/44-arc.log
+Pin violations: 0
+Net violations: 0

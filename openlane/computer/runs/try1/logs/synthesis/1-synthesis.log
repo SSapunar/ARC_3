@@ -1,0 +1,86 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.38 (git sha1 543faed9c8c, clang++ 17.0.6 -fPIC -Os)
+
+[TCL: yosys -import] Command name collision: found pre-existing command `cd' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `eval' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `exec' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `read' -> skip.
+[TCL: yosys -import] Command name collision: found pre-existing command `trace' -> skip.
+
+1. Executing Liberty frontend: /project/.volare/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /project/openlane/computer/src/computer.v
+Parsing SystemVerilog input from `/project/openlane/computer/src/computer.v' to AST representation.
+Storing AST representation for module `$abstract\computer'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /project/openlane/computer/src/alu.v
+Parsing SystemVerilog input from `/project/openlane/computer/src/alu.v' to AST representation.
+Storing AST representation for module `$abstract\alu'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /project/openlane/computer/src/pc.v
+Parsing SystemVerilog input from `/project/openlane/computer/src/pc.v' to AST representation.
+Storing AST representation for module `$abstract\pc'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /project/openlane/computer/src/mux2.v
+Parsing SystemVerilog input from `/project/openlane/computer/src/mux2.v' to AST representation.
+Storing AST representation for module `$abstract\mux2'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /project/openlane/computer/src/instruction_memory.v
+Parsing SystemVerilog input from `/project/openlane/computer/src/instruction_memory.v' to AST representation.
+Storing AST representation for module `$abstract\instruction_memory'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /project/openlane/computer/src/register.v
+Parsing SystemVerilog input from `/project/openlane/computer/src/register.v' to AST representation.
+Storing AST representation for module `$abstract\register'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /project/openlane/computer/src/data_memory.v
+Parsing SystemVerilog input from `/project/openlane/computer/src/data_memory.v' to AST representation.
+Storing AST representation for module `$abstract\data_memory'.
+Successfully finished Verilog frontend.
+
+9. Executing HIERARCHY pass (managing design hierarchy).
+
+10. Executing AST frontend in derive mode using pre-parsed AST for module `\computer'.
+Generating RTLIL representation for module `\computer'.
+
+10.1. Analyzing design hierarchy..
+Top module:  \computer
+
+10.2. Executing AST frontend in derive mode using pre-parsed AST for module `\alu'.
+Generating RTLIL representation for module `\alu'.
+
+10.3. Executing AST frontend in derive mode using pre-parsed AST for module `\data_memory'.
+Generating RTLIL representation for module `\data_memory'.
+
+10.4. Executing AST frontend in derive mode using pre-parsed AST for module `\register'.
+Generating RTLIL representation for module `\register'.
+
+10.5. Executing AST frontend in derive mode using pre-parsed AST for module `\instruction_memory'.
+/project/openlane/computer/src/instruction_memory.v:11: ERROR: Can not open file `im.dat` for \$readmemb.

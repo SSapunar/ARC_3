@@ -1,0 +1,18 @@
+OpenROAD b16bda7e82721d10566ff7e2b68f1ff0be9f9e38 
+Features included (+) or not (-): +Charts +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /project/openlane/computer/runs/try3/tmp/merged.nom.lef, created 14 layers, 25 vias, 445 library cells
+[INFO ODB-0127] Reading DEF file: /project/openlane/computer/runs/try3/results/routing/computer.def
+[INFO ODB-0128] Design: computer
+[INFO ODB-0130]     Created 11 pins.
+[INFO ODB-0131]     Created 9494 components and 37054 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 37038 connections.
+[INFO ODB-0133]     Created 9 nets and 8 connections.
+[INFO ODB-0134] Finished DEF file: /project/openlane/computer/runs/try3/results/routing/computer.def
+Top-level design name: computer
+Found default power net 'VPWR'
+Found default ground net 'VGND'
+Found 1 power ports.
+Found 1 ground ports.
+Modified power connections of 9494/9494 cells.

@@ -1,0 +1,102 @@
+library (computer) {
+  comment                        : "";
+  delay_model                    : table_lookup;
+  simulation                     : false;
+  capacitive_load_unit (1,pF);
+  leakage_power_unit             : 1pW;
+  current_unit                   : "1A";
+  pulling_resistance_unit        : "1kohm";
+  time_unit                      : "1ns";
+  voltage_unit                   : "1v";
+  library_features(report_delay_calculation);
+
+  input_threshold_pct_rise : 50;
+  input_threshold_pct_fall : 50;
+  output_threshold_pct_rise : 50;
+  output_threshold_pct_fall : 50;
+  slew_lower_threshold_pct_rise : 20;
+  slew_lower_threshold_pct_fall : 20;
+  slew_upper_threshold_pct_rise : 80;
+  slew_upper_threshold_pct_fall : 80;
+  slew_derate_from_library : 1.0;
+
+
+  nom_process                    : 1.0;
+  nom_temperature                : 100.0;
+  nom_voltage                    : 1.60;
+
+  type ("alu_out_bus") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 8;
+    bit_from : 7;
+    bit_to : 0;
+  }
+
+  cell ("computer") {
+    interface_timing : true;
+    pin("clk") {
+      direction : input;
+      clock : true;
+      capacitance : 0.0000;
+      timing() {
+        timing_sense : positive_unate;
+        timing_type : min_clock_tree_path;
+	cell_rise(scalar) {
+          values("INF");
+	}
+	cell_fall(scalar) {
+          values("INF");
+	}
+      }
+      timing() {
+        timing_sense : positive_unate;
+        timing_type : max_clock_tree_path;
+	cell_rise(scalar) {
+          values("-INF");
+	}
+	cell_fall(scalar) {
+          values("-INF");
+	}
+      }
+    }
+    bus("alu_out_bus") {
+      bus_type : alu_out_bus;
+      direction : output;
+      capacitance : 0.0000;
+    pin("alu_out_bus[7]") {
+      direction : output;
+      capacitance : 0.0009;
+    }
+    pin("alu_out_bus[6]") {
+      direction : output;
+      capacitance : 0.0005;
+    }
+    pin("alu_out_bus[5]") {
+      direction : output;
+      capacitance : 0.0007;
+    }
+    pin("alu_out_bus[4]") {
+      direction : output;
+      capacitance : 0.0010;
+    }
+    pin("alu_out_bus[3]") {
+      direction : output;
+      capacitance : 0.0006;
+    }
+    pin("alu_out_bus[2]") {
+      direction : output;
+      capacitance : 0.0005;
+    }
+    pin("alu_out_bus[1]") {
+      direction : output;
+      capacitance : 0.0010;
+    }
+    pin("alu_out_bus[0]") {
+      direction : output;
+      capacitance : 0.0006;
+    }
+    }
+  }
+
+}

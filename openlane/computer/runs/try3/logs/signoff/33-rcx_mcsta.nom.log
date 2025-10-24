@@ -1,0 +1,246 @@
+OpenSTA 2.5.0 GITDIR-NOT Copyright (c) 2024, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+define_corners Slowest Typical Fastest
+read_liberty -corner Slowest /project/.volare/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib
+read_liberty -corner Typical /project/.volare/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_liberty -corner Fastest /project/.volare/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib
+Using 1e-12 for capacitance...
+Using 1e+03 for resistance...
+Using 1e-09 for time...
+Using 1e+00 for voltage...
+Using 1e-03 for current...
+Using 1e-09 for power...
+Using 1e-06 for distance...
+Reading netlist '/project/openlane/computer/runs/try3/results/routing/computer.nl.v'…
+Warning: /project/openlane/computer/runs/try3/results/routing/computer.nl.v line 153, module sky130_fd_sc_hd__tapvpwrvgnd_1 not found. Creating black box for TAP_TAPCELL_ROW_0_130.
+Warning: /project/openlane/computer/runs/try3/results/routing/computer.nl.v line 630, module sky130_fd_sc_hd__fill_1 not found. Creating black box for FILLER_0_0_27.
+Warning: /project/openlane/computer/runs/try3/results/routing/computer.nl.v line 752, module sky130_fd_sc_hd__fill_2 not found. Creating black box for FILLER_0_0_405.
+Reading design constraints file at '/project/openlane/computer/computer.sdc'…
+[INFO]: No (un)set_propagated_clock found in /project/openlane/computer/computer.sdc
+[INFO]: Propagating all clocks
+min_report
+
+===========================================================================
+report_checks -path_delay min (Hold)
+============================================================================
+======================= Fastest Corner ===================================
+
+No paths found.
+
+worst slack corner Fastest: INF
+======================= Slowest Corner ===================================
+
+No paths found.
+
+worst slack corner Slowest: INF
+======================= Typical Corner ===================================
+
+No paths found.
+
+worst slack corner Typical: INF
+min_report_end
+max_report
+
+===========================================================================
+report_checks -path_delay max (Setup)
+============================================================================
+======================= Fastest Corner ===================================
+
+No paths found.
+
+worst slack corner Fastest: INF
+======================= Slowest Corner ===================================
+
+No paths found.
+
+worst slack corner Slowest: INF
+======================= Typical Corner ===================================
+
+No paths found.
+
+worst slack corner Typical: INF
+max_report_end
+checks_report
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= Fastest Corner ===================================
+
+No paths found.
+
+======================= Slowest Corner ===================================
+
+No paths found.
+
+======================= Typical Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= Fastest Corner ===================================
+
+No paths found.
+
+======================= Slowest Corner ===================================
+
+No paths found.
+
+======================= Typical Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= Fastest Corner ===================================
+
+
+max slew violations count Fastest: 0
+max fanout violations count Fastest: 0
+max cap violations count Fastest: 0
+======================= Slowest Corner ===================================
+
+
+max slew violations count Slowest: 0
+max fanout violations count Slowest: 0
+max cap violations count Slowest: 0
+======================= Typical Corner ===================================
+
+
+max slew violations count Typical: 0
+max fanout violations count Typical: 0
+max cap violations count Typical: 0
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 9 unannotated drivers.
+ clk
+ computer_1/HI
+ computer_2/HI
+ computer_3/HI
+ computer_4/HI
+ computer_5/HI
+ computer_6/HI
+ computer_7/HI
+ computer_8/HI
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 8 unconstrained endpoints.
+  alu_out_bus[0]
+  alu_out_bus[1]
+  alu_out_bus[2]
+  alu_out_bus[3]
+  alu_out_bus[4]
+  alu_out_bus[5]
+  alu_out_bus[6]
+  alu_out_bus[7]
+checks_report_end
+power_report
+
+===========================================================================
+ report_power
+============================================================================
+======================= Fastest Corner ===================================
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Combinational          0.00e+00   0.00e+00   2.43e-11   2.43e-11   0.1%
+Clock                  0.00e+00   0.00e+00   2.59e-08   2.59e-08  99.9%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  0.00e+00   0.00e+00   2.59e-08   2.59e-08 100.0%
+                           0.0%       0.0%     100.0%
+
+======================= Slowest Corner ===================================
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Combinational          0.00e+00   0.00e+00   2.43e-11   2.43e-11   0.1%
+Clock                  0.00e+00   0.00e+00   2.59e-08   2.59e-08  99.9%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  0.00e+00   0.00e+00   2.59e-08   2.59e-08 100.0%
+                           0.0%       0.0%     100.0%
+
+======================= Typical Corner ===================================
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Combinational          0.00e+00   0.00e+00   2.43e-11   2.43e-11   0.1%
+Clock                  0.00e+00   0.00e+00   2.59e-08   2.59e-08  99.9%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  0.00e+00   0.00e+00   2.59e-08   2.59e-08 100.0%
+                           0.0%       0.0%     100.0%
+
+power_report_end
+skew_report
+
+===========================================================================
+report_clock_skew
+============================================================================
+Clock clk
+No launch/capture paths found.
+
+skew_report_end
+summary_report
+
+===========================================================================
+report_tns
+============================================================================
+tns 0.00
+
+===========================================================================
+report_wns
+============================================================================
+wns 0.00
+
+===========================================================================
+report_worst_slack -max (Setup)
+============================================================================
+worst slack INF
+
+===========================================================================
+report_worst_slack -min (Hold)
+============================================================================
+worst slack INF
+summary_report_end
+check_nonpropagated_clocks
+check_nonpropagated_clocks_end
+[WARNING] Did not save OpenROAD database!
+Writing SDF files for all corners…
+Writing SDF for the Fastest corner to /project/openlane/computer/runs/try3/results/routing/mca/process_corner_nom/computer.Fastest.sdf…
+Writing SDF for the Slowest corner to /project/openlane/computer/runs/try3/results/routing/mca/process_corner_nom/computer.Slowest.sdf…
+Writing SDF for the Typical corner to /project/openlane/computer/runs/try3/results/routing/mca/process_corner_nom/computer.Typical.sdf…
+Writing timing models for all corners…
+Writing timing models for the Fastest corner to /project/openlane/computer/runs/try3/results/routing/mca/process_corner_nom/computer.Fastest.lib…
+Writing timing models for the Slowest corner to /project/openlane/computer/runs/try3/results/routing/mca/process_corner_nom/computer.Slowest.lib…
+Writing timing models for the Typical corner to /project/openlane/computer/runs/try3/results/routing/mca/process_corner_nom/computer.Typical.lib…

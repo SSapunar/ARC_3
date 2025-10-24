@@ -1,0 +1,25 @@
+- status: 0 - openlane design prep
+  runtime_s: 1.84
+  runtime_ts: 0h0m1s843ms
+- status: 1 - synthesis - yosys
+  runtime_s: 0.55
+  runtime_ts: 0h0m0s553ms
+- status: 2 - sta - openroad
+  runtime_s: 0.22
+  runtime_ts: 0h0m0s218ms
+- status: 3 - floorplan initialization - openroad
+  runtime_s: 0.64
+  runtime_ts: 0h0m0s641ms
+- status: 4 - ioplace - openroad
+  runtime_s: 0.33
+  runtime_ts: 0h0m0s334ms
+- status: 5 - tap/decap insertion - openroad
+  runtime_s: 0.33
+  runtime_ts: 0h0m0s333ms
+---
+- status: routed
+  runtime_s: -1
+  runtime_ts: '-1'
+- status: flow failed
+  runtime_s: 5.0
+  runtime_ts: 0h0m5s0ms

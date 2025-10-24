@@ -1,0 +1,1 @@
+lvs {/project/openlane/computer/runs/try3/results/signoff/computer.spice computer} {/project/openlane/computer/runs/try3/tmp/signoff/38-computer.pnl.v computer} /project/.volare/sky130A/libs.tech/netgen/sky130A_setup.tcl /project/openlane/computer/runs/try3/logs/signoff/41-computer.lef.lvs.log -json

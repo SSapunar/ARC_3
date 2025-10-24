@@ -1,0 +1,6 @@
+<< properties >>
+string FIXED_BBOX 0 0 40000 40000
+string GDS_END 912098
+string GDS_FILE /project/openlane/computer/runs/try3/results/signoff/computer.magic.gds
+string GDS_START 10524
+<< end >>
